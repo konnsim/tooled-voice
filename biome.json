@@ -21,6 +21,11 @@
       "!apps/mobile/ios/**",
       "!apps/mobile/.expo/**",
       "!apps/api/drizzle/meta/**"
-    ]
+    ],
+    "rules": {
+      "performance": {
+        "useTopLevelRegex": "off"
+      }
+    }
   }
 }

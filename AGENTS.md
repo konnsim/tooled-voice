@@ -62,7 +62,6 @@ Write code that is **accessible, performant, type-safe, and maintainable**. Focu
 - Prefer `unknown` over `any` when the type is genuinely unknown
 - Use const assertions (`as const`) for immutable values and literal types
 - Leverage TypeScript's type narrowing instead of type assertions
-- Use meaningful variable names instead of magic numbers - extract constants with descriptive names
 
 ### Modern JavaScript/TypeScript
 
@@ -109,6 +108,8 @@ Write code that is **accessible, performant, type-safe, and maintainable**. Focu
 - Use early returns to reduce nesting
 - Prefer simple conditionals over nested ternary operators
 - Group related code together and separate concerns
+- Inline obvious numbers and values that are used once (`cents / 100`, `split(/\s+/)`). Do not add a named constant, regex constant or wrapper function that is used once and adds no meaning.
+- Write a comment only when the reason for the code is not clear from the code. Do not write comments that repeat what the code does or where a value came from.
 
 ### Security
 
@@ -120,7 +121,6 @@ Write code that is **accessible, performant, type-safe, and maintainable**. Focu
 ### Performance
 
 - Avoid spread syntax in accumulators within loops
-- Use top-level regex literals instead of creating them in loops
 - Prefer specific imports over namespace imports
 - Avoid barrel files (index files that re-export everything)
 - Use proper image components (e.g., Next.js `<Image>`) over `<img>` tags
